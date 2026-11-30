@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-cream: #FFFBF2;
+  --color-cream-deep: #F8EFE0;
+  --color-pastel-yellow: #FCE79C;
+  --color-pastel-yellow-soft: #FEF5D4;
+  --color-coral: #E86B5E;
+  --color-coral-hover: #D4584B;
+  --color-coral-soft: #FCE5E2;
+  --color-ink: #2C211D;
+  --color-ink-muted: #6C5850;
+  --color-sage: #2D7A5E;
+  --color-sage-soft: #E5F3ED;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Subtle hanji paper warmth without visual noise */
+.hanji-surface {
+  background-color: #FFFDF8;
+  background-image: radial-gradient(rgba(168, 128, 96, 0.045) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* Traditional bojagi-inspired hairline frame */
+.bojagi-frame {
+  border: 1px solid rgba(138, 97, 78, 0.16);
+  box-shadow: 0 12px 32px -12px rgba(74, 48, 36, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

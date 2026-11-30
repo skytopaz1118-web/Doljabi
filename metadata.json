@@ -1,0 +1,6 @@
+{
+  "name": "Doljabi Secrets",
+  "description": "An interactive cultural guide teaching international guests about Korea's 1st birthday Doljabi ritual, its Joseon-era origins, a Myth or Fact quiz, and key English expressions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
