@@ -196,11 +196,11 @@ export const EXPRESSION_MATCHES: ExpressionData[] = [
     partyExample: '“Happy first birthday! What a wonderful milestone for your whole family.”',
   },
   {
-    id: 'set-heart-on',
-    expression: "set one's heart on",
+    id: 'grain-of-salt',
+    expression: 'take it with a grain of salt',
     partOfSpeech: 'idiom',
-    meaning: 'To want or focus on a specific choice very deeply and determinately.',
-    partyExample: '“Look how fast he crawled—he really set his heart on that yellow pencil!”',
+    meaning: 'To not completely believe something because it may not be true or literal.',
+    partyExample: "“Picking money doesn't guarantee wealth, so take it with a grain of salt!”",
   },
   {
     id: 'wish-well',

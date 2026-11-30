@@ -4,7 +4,7 @@ import { EXPRESSION_MATCHES } from '../data/doljabiData';
 
 // Deliberately ordered differently from EXPRESSION_MATCHES so users truly match them
 const MEANING_CARDS = [
-  EXPRESSION_MATCHES[1], // set one's heart on
+  EXPRESSION_MATCHES[1], // take it with a grain of salt
   EXPRESSION_MATCHES[2], // wish someone well
   EXPRESSION_MATCHES[0], // milestone
 ];
